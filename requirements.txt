@@ -1,0 +1,16 @@
+# Initial dependency baseline from scripts/setup_environment.py.
+# Verify versions and the complete dependency graph before a reproducibility release.
+torch
+torchvision
+opencv-python
+albumentations
+numpy
+tqdm
+Pillow
+wandb
+
+# TrackEval is checked by the project's environment setup helper.
+# Install separately if needed:
+# pip install git+https://github.com/JonathonLuiten/TrackEval.git
+
+# YOLOX and ByteTrack are external repositories; see third_party/README.md.

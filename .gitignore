@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+awtrack_env/
+awtrack_env2/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Datasets and generated augmentations
+data/MOT17/
+data/datasets/
+MOT17/
+MOT17_adverse/
+LMOT-real/
+datasets/
+augmented/
+generated_augmentations/
+
+# Model weights and checkpoints
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.onnx
+*.engine
+
+# Experiment outputs
+outputs/
+runs/
+wandb/
+track_results/
+tracker_results/
+test_tracker_results/
+trackeval_output/
+trackeval_test*/
+results/
+logs/
+*.log
+
+# Archives and temporary files
+*.zip
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Generated analysis artifacts (review before force-adding)
+degradation_stats_*.csv
+degradation_summary_*.csv
